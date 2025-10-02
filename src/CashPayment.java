@@ -1,0 +1,11 @@
+public class CashPayment implements PaymentMethod {
+    @Override
+    public void pay(double amount) {
+        System.out.println("Thanh toán " + amount + " bằng tiền mặt.");
+    }
+
+    @Override
+    public String getName() {
+        return "Tiền mặt";
+    }
+}
